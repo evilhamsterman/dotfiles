@@ -1,86 +1,83 @@
 {
     "$help": "https://aka.ms/terminal-documentation",
     "$schema": "https://aka.ms/terminal-profiles-schema",
-    "actions": 
-    [
+    "actions": [
         {
-            "command": 
-            {
+            "command": {
                 "action": "copy",
                 "singleLine": false
             },
             "id": "User.copy.644BA8F2"
         },
         {
-            "command": "paste",
-            "id": "User.paste"
-        },
-        {
             "command": "toggleBroadcastInput",
             "id": "User.toggleBroadcastInput"
         },
         {
-            "command": "find",
-            "id": "User.find"
+            "command": "paste",
+            "id": "User.paste"
         },
         {
-            "command": 
-            {
+            "command": {
                 "action": "splitPane",
                 "split": "auto",
                 "splitMode": "duplicate"
             },
             "id": "User.splitPane.A6751878"
+        },
+        {
+            "command": "find",
+            "id": "User.find"
         }
     ],
     "copyFormatting": "none",
     "copyOnSelect": false,
-    "defaultProfile": "{51855cb2-8cce-5362-8f54-464b92b32386}",
-    "keybindings": 
-    [
+    "defaultProfile": "{fe99dafc-98e2-5301-acdf-608b54fc9592}",
+    "keybindings": [
         {
             "id": "User.copy.644BA8F2",
             "keys": "ctrl+c"
-        },
-        {
-            "id": "User.paste",
-            "keys": "ctrl+v"
-        },
-        {
-            "id": "User.find",
-            "keys": "ctrl+shift+f"
         },
         {
             "id": "User.toggleBroadcastInput",
             "keys": "ctrl+alt+b"
         },
         {
+            "id": "User.find",
+            "keys": "ctrl+shift+f"
+        },
+        {
+            "id": "User.paste",
+            "keys": "ctrl+v"
+        },
+        {
             "id": "User.splitPane.A6751878",
             "keys": "alt+shift+d"
         }
     ],
-    "newTabMenu": 
-    [
+    "newTabMenu": [
         {
             "type": "remainingProfiles"
         }
     ],
-    "profiles": 
-    {
-        "defaults": 
-        {
+    "profiles": {
+        "defaults": {
             "adjustIndistinguishableColors": "indexed",
             "colorScheme": "Everforest Dark Hard",
             "experimental.retroTerminalEffect": false,
-            "font": 
-            {
+            "font": {
                 "face": "FiraCode Nerd Font"
             },
             "opacity": 82,
             "useAcrylic": true
         },
-        "list": 
-        [
+        "list": [
+            {
+                "guid": "{fe99dafc-98e2-5301-acdf-608b54fc9592}",
+                "name": "cachyos",
+                "source": "Microsoft.WSL",
+                "hidden": false
+            },
             {
                 "adjustIndistinguishableColors": "always",
                 "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
@@ -89,38 +86,38 @@
                 "source": "Windows.Terminal.PowershellCore"
             },
             {
-                "commandline": "%SystemRoot%\\System32\\cmd.exe",
-                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
-                "hidden": false,
-                "name": "Command Prompt"
-            },
-            {
-                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
-                "hidden": false,
-                "name": "Azure Cloud Shell",
-                "source": "Windows.Terminal.Azure"
-            },
-            {
                 "guid": "{51855cb2-8cce-5362-8f54-464b92b32386}",
                 "hidden": false,
                 "name": "Ubuntu",
                 "source": "CanonicalGroupLimited.Ubuntu_79rhkp1fndgsc"
             },
             {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": true,
+                "name": "Command Prompt"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": true,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            },
+            {
                 "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
                 "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
-                "hidden": false,
+                "hidden": true,
                 "name": "Windows PowerShell"
             },
             {
                 "guid": "{2ece5bfe-50ed-5f3a-ab87-5cd4baafed2b}",
-                "hidden": false,
+                "hidden": true,
                 "name": "Git Bash",
                 "source": "Git"
             },
             {
                 "guid": "{d7b20cea-47a9-518c-95a4-c8bd91e2e1c6}",
-                "hidden": false,
+                "hidden": true,
                 "name": "Ubuntu 22.04.2 LTS",
                 "source": "CanonicalGroupLimited.Ubuntu22.04LTS_79rhkp1fndgsc"
             },
@@ -131,69 +128,32 @@
                 "source": "Windows.Terminal.Wsl"
             },
             {
-                "guid": "{5b9bca3f-aa36-5613-88ae-853cfe1f7605}",
-                "hidden": false,
-                "name": "rancher-desktop",
-                "source": "Microsoft.WSL"
-            },
-            {
                 "guid": "{acbafd15-cbbb-5bb3-8a61-bed446ff4b83}",
-                "hidden": false,
+                "hidden": true,
                 "name": "Ubuntu 24.04 LTS",
                 "source": "CanonicalGroupLimited.Ubuntu24.04LTS_79rhkp1fndgsc"
             },
             {
                 "guid": "{d8e96812-b789-5068-a5ae-10b2fb53e95f}",
-                "hidden": false,
+                "hidden": true,
                 "name": "Ubuntu 24.04.1 LTS",
                 "source": "CanonicalGroupLimited.Ubuntu24.04LTS_79rhkp1fndgsc"
             },
             {
-                "guid": "{6226aa06-bb94-5f58-b847-bdcd86eb87dd}",
-                "hidden": false,
-                "name": "rancher-desktop",
-                "source": "Microsoft.WSL"
-            },
-            {
-                "guid": "{05812c75-2228-5e45-8ce6-18003c8300ca}",
-                "hidden": false,
-                "name": "rancher-desktop",
-                "source": "Microsoft.WSL"
-            },
-            {
-                "guid": "{8373e82c-f79b-5012-8eed-e5efaf12d7a0}",
-                "hidden": false,
-                "name": "rancher-desktop",
-                "source": "Microsoft.WSL"
-            },
-            {
-                "guid": "{0018fa0d-4a92-58b5-a66a-0a56a05e5f3e}",
-                "hidden": false,
-                "name": "rancher-desktop",
-                "source": "Microsoft.WSL"
-            },
-            {
-                "guid": "{f42ee18d-3188-5968-a84d-3a2bcc733902}",
-                "hidden": false,
-                "name": "rancher-desktop",
-                "source": "Microsoft.WSL"
-            },
-            {
-                "guid": "{1920f926-47d2-5471-9770-cc877ff0909f}",
-                "hidden": false,
-                "name": "rancher-desktop",
-                "source": "Microsoft.WSL"
-            },
-            {
                 "guid": "{c5cecccc-7dd5-5032-9d30-91861f8a6035}",
-                "hidden": false,
+                "hidden": true,
                 "name": "rancher-desktop-data",
+                "source": "Microsoft.WSL"
+            },
+            {
+                "guid": "{cde79e32-ab4d-5173-990d-9a7abfadb314}",
+                "hidden": true,
+                "name": "rancher-desktop",
                 "source": "Microsoft.WSL"
             }
         ]
     },
-    "schemes": 
-    [
+    "schemes": [
         {
             "background": "#1E2326",
             "black": "#272E33",
