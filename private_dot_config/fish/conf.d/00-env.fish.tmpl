@@ -77,17 +77,8 @@ if test -d /snap/bin
     fish_add_path /snap/bin
 end
     {{ if and (.chezmoi.kernel.osrelease | lower | contains "microsoft") (not .remote) }}
-# Connect to Windows ssh-agent if running in WSL
+# ssh-agent via systemd user socket (ssh-agent.socket.d/override.conf)
 set -gx SSH_AUTH_SOCK $HOME/.ssh/agent.sock
-
-if not test -d $HOME/.ssh
-    mkdir -p -m 700 $HOME/.ssh
-end
-set -gx SSH_AGENT_PID (fuser $SSH_AUTH_SOCK 2>/dev/null)
-
-if type -q socat; and not test -S $SSH_AUTH_SOCK;
-    setsid socat UNIX-LISTEN:$SSH_AUTH_SOCK,fork EXEC:"npiperelay.exe -ei -s //./pipe/openssh-ssh-agent",nofork &
-end
 
 # alias local Windows tailscale agent if it exists
 if type -q tailscale.exe

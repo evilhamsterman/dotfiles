@@ -1,0 +1,7 @@
+{{- if and (eq .chezmoi.os "linux") (.chezmoi.kernel.osrelease | lower | contains "microsoft") (not .remote) -}}
+[Socket]
+ListenStream=
+ListenStream=%h/.ssh/agent.sock
+SocketMode=0600
+DirectoryMode=0700
+{{- end }}
