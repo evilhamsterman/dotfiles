@@ -55,6 +55,10 @@ Use the native `kubectl` wait and watch features rather than for loops when wait
 - Keep documentation and example code terse. Do not document internal decision rationale in example snippets, and do not expand capacity/edge-case detail beyond what was asked — the user consistently trims this.
 - For HTML/CSS slide decks and reports: render and visually verify every slide with Playwright before declaring done. Check specifically for inline-span leakage, slide overflow, and chart axis direction.
 
+## Project Agent Instructions
+- When asked to create project instructions (including `/init`), write them to `AGENTS.md`, not `CLAUDE.md`.
+- If a project has a `CLAUDE.md`, offer to rename it to `AGENTS.md` (`git mv` when tracked).
+
 ## Obsidian Projects
 - Every QIT Jira Epic assigned to me must have an associated Obsidian project. Obsidian projects do not require an Epic; when one exists, link it in the project note's `## Status` section as `**Jira Epic:**` (https://qumulo.atlassian.net/browse/QIT-<n>).
 - A project with a linked Epic can be archived once the Epic is Done. Check the Epic status before archiving.
